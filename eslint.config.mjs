@@ -12,6 +12,10 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Thư mục tạm, dữ liệu và skill của Claude — không phải mã của ứng dụng.
+    "tmp/**",
+    "data/**",
+    ".claude/**",
   ]),
 ]);
 
